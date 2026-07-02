@@ -1,5 +1,4 @@
 # Post-Mortem & Error Resolution Notes
-
 This document summarizes the technical issues encountered during the setup and validation of the BeaconOps API, their root causes, and the exact steps taken to resolve them. Use these notes for interview preparation.
 
 ---
