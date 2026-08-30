@@ -1,9 +1,27 @@
-node_modules
-# Keep environment variables out of version control
-.env
+node_modules/
 
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Prisma generated client (if emitted outside node_modules)
 /generated/prisma
 
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor / local junk
+.vscode/
+.idea/
 *.bak
 *.lnk
 tempCodeRunnerFile.js
+*.sw?
+
+# Coverage / build artifacts if added later
+coverage/
+dist/
